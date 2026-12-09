@@ -8,7 +8,7 @@ button.onclick=()=>video.paused?video.play().catch(updateMotion):video.pause();
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)video.play().catch(updateMotion);
 
 // Вкажи код свого сайту з GoatCounter, щоб увімкнути статистику.
-const counterCode = '';
+const counterCode = 'cxfg3180';
 if(counterCode && location.protocol==='https:'){
  const base='https://'+counterCode+'.goatcounter.com';
  const script=document.createElement('script');
